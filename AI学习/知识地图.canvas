@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"road","type":"file","file":"AI学习/学习地图.md","x":500,"y":0,"width":420,"height":200},
+		{"id":"m1","type":"file","file":"AI学习/01_数学与基础/MOC-数学与基础.md","x":0,"y":300,"width":300,"height":160},
+		{"id":"m2","type":"file","file":"AI学习/02_机器学习/MOC-机器学习.md","x":340,"y":300,"width":300,"height":160},
+		{"id":"m3","type":"file","file":"AI学习/03_深度学习/MOC-深度学习.md","x":680,"y":300,"width":300,"height":160},
+		{"id":"m4","type":"file","file":"AI学习/04_大模型工程/MOC-大模型工程.md","x":1020,"y":300,"width":300,"height":160},
+		{"id":"m5","type":"file","file":"AI学习/05_论文与研究/MOC-论文阅读.md","x":0,"y":540,"width":300,"height":160},
+		{"id":"m6","type":"file","file":"AI学习/06_就业与面试/MOC-就业面试.md","x":340,"y":540,"width":300,"height":160},
+		{"id":"m7","type":"file","file":"AI学习/07_项目实战/MOC-项目实战.md","x":680,"y":540,"width":300,"height":160},
+		{"id":"res","type":"file","file":"AI学习/09_资源/课程书籍与工具.md","x":1020,"y":540,"width":300,"height":160},
+		{"id":"home","type":"file","file":"AI学习/Home.md","x":0,"y":0,"width":420,"height":200}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"home","fromSide":"bottom","toNode":"road","toSide":"top"},
+		{"id":"e2","fromNode":"home","fromSide":"right","toNode":"m1","toSide":"left"},
+		{"id":"e3","fromNode":"m1","fromSide":"right","toNode":"m2","toSide":"left"},
+		{"id":"e4","fromNode":"m2","fromSide":"right","toNode":"m3","toSide":"left"},
+		{"id":"e5","fromNode":"m3","fromSide":"right","toNode":"m4","toSide":"left"},
+		{"id":"e6","fromNode":"road","fromSide":"bottom","toNode":"m5","toSide":"top"},
+		{"id":"e7","fromNode":"road","fromSide":"bottom","toNode":"m6","toSide":"top"},
+		{"id":"e8","fromNode":"m6","fromSide":"right","toNode":"m7","toSide":"left"},
+		{"id":"e9","fromNode":"m4","fromSide":"bottom","toNode":"res","toSide":"top"}
+	]
+}
