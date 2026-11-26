@@ -1,0 +1,15 @@
+# Obsidian 运行时状态（每次打开都会变，不适合版本控制）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian 本地缓存
+.obsidian/cache
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp

@@ -1,0 +1,8 @@
+{
+  "attachmentFolderPath": "10_附件",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "readableLineLength": true
+}
